@@ -1,0 +1,9 @@
+{
+  "name": "STUDY ON",
+  "short_name": "STUDY ON",
+  "description": "Lern-App mit Karten, Regeln, Noten, Tests und 365 Sidequests",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#0A84FF"
+}
